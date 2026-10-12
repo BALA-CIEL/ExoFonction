@@ -1,5 +1,7 @@
 #pragma once
 
 // Fonction message d'accueil
-void afficherMessageAccueil();
+void AfficherMessageAccueil();
 
+// Fonction diviser : 
+double Diviser(double dividende, double diviseur);

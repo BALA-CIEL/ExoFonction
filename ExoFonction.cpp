@@ -5,5 +5,5 @@ using namespace std;
 
 int main()
 {
-
+	cout << Diviser(145, 0) << endl;
 }
